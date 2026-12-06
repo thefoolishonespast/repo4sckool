@@ -1,0 +1,97 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="9algIe_QlJP33AFgiKTj">
+    <mxGraphModel dx="912" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-5" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="H27NMhaDd5xjHGXFUM1H-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fontFamily=Comic Sans MS;" value="start" vertex="1">
+          <mxGeometry height="60" width="100" x="255" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;fontFamily=Comic Sans MS;" value="A program that continuously prompts the user to enter a number (using a loop)&lt;div&gt;until user enter number 0.&lt;div&gt;For each number entered, the program should make a decision&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="50" x="355" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-7" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="H27NMhaDd5xjHGXFUM1H-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="DECLARATIONS&lt;div&gt;num number&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="255" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-6" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="output &quot;Please input a number. Type 0 to end program.&quot;&lt;div&gt;input number&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="230" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-27" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="H27NMhaDd5xjHGXFUM1H-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="number != 0?" vertex="1">
+          <mxGeometry height="130" width="130" x="240" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="stop" vertex="1">
+          <mxGeometry height="60" width="100" x="645" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-12" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="H27NMhaDd5xjHGXFUM1H-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="547.75" y="500" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-13" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="H27NMhaDd5xjHGXFUM1H-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;" value="yes" vertex="1">
+          <mxGeometry height="30" width="60" x="295" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-30" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="H27NMhaDd5xjHGXFUM1H-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="487.5" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-31" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="H27NMhaDd5xjHGXFUM1H-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-17" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="number &amp;gt; 0?" vertex="1">
+          <mxGeometry height="130" width="130" x="240" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-25" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="H27NMhaDd5xjHGXFUM1H-6">
+          <mxGeometry relative="1" x="-0.8922" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="950" />
+              <mxPoint x="80" y="950" />
+              <mxPoint x="80" y="355" />
+            </Array>
+            <mxPoint x="110" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-18" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="output number + &quot; is negative&quot;" vertex="1">
+          <mxGeometry height="60" width="210" x="330" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-26" edge="1" parent="1" source="H27NMhaDd5xjHGXFUM1H-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-20" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="output number + &quot; is positive&quot;" vertex="1">
+          <mxGeometry height="60" width="200" x="100" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;" value="yes" vertex="1">
+          <mxGeometry height="30" width="60" x="210" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="H27NMhaDd5xjHGXFUM1H-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="470" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

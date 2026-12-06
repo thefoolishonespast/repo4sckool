@@ -1,0 +1,65 @@
+//The telecommunications company charges a monthly base fee of $5 for texting services, with additional charges as follows:
+//The first 100 monthly text messages are included in the base fee.
+//A fee of three cents is applied to each text message sent after the first 100, up to 300 messages.
+//A fee of two cents is applied to each text message sent after the 300th message up to 1000 messages.
+//A fee of one cent is applied to each text message sent after the 1000th message.
+//A total tax rate of 7% is added to all bills.
+
+Start
+    DECLARATIONS
+
+        num baseFee = 5
+        str customerName
+        str customerPhoneNumber
+        num messagesSent
+        num messageFee //this will be the amount before taxes
+        
+        //you can think of the free 100 messages as range0
+        num range1Limit = 100
+        num range1Messages //between 101 and 301 messages
+        num range2Limit = 300
+        num range2Messages //between 301 and 1001 messages
+        num range3Limit = 1000
+        num range3Messages //over 1000 messages
+        num range1Fee = 0.03 //3 cents
+        num range2Fee = 0.02 //2 cents
+        num range3Fee = 0.01 //1 cent
+        num taxAmount //messageFee times taxRate
+        num taxRate = 0.07
+        num finalBill //this will be messageFee + taxAmount
+
+    housekeeping()
+    messageCalculation()
+    billCalculationAndVerdict()
+    
+
+End
+
+    housekeeping() //gets all the information
+        customerName = input("Enter customer name: )
+        customerPhoneNumber = input("Enter " + customerName + "'s phone number: ")
+        messagesSent = input("Enter " + customerName + "'s total message count: ")
+    return
+
+    messageCalculation()
+        if messagesSent > range3Limit           //this is any message amount over 1000 messages  
+            range3Messages = messagesSent - range3Limit
+            range2Messages = range3Limit - range2Limit //should equate to 700 messages
+            range1Messages = range2Limit - range1Limit //should equate to 200 messages
+        else if messagesSent > range2Limit      //any message amount between 301 to 1000 messages
+            range2Messages = messagesSent - range2Limit
+            range1Messages = messagesSent - range1Limit
+        else if messagesSent > range1Limit      //any message amount between 101 to 300, ex. if messagesSent is 121, range1Messages would equal 21 
+            range1Messages = messagesSent - range1Limit
+        endif
+    return
+
+    billCalculation()
+        messageFee = baseFee + (range1Messages * range1Fee) + (range2Messages * range2Fee) + (range3Messages + range3Fee)
+        taxAmount = messageFee * taxRate
+        finalBill = messageFee + taxAmount
+        output("Final Total Bill")
+        output(customerName + " | Phone Number : " + customerPhoneNumber)
+        output("Charge is: $" + finalBill)
+    return
+

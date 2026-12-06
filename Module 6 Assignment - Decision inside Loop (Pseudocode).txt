@@ -1,0 +1,23 @@
+//A program that continuously prompts the user to enter a number (using a loop) until user enter number 0.
+//For each number entered, the program should make a decision
+start
+
+    DECLARATIONS
+        num number
+    
+    output "Please input a number. Type 0 to end program."
+    input number
+
+    while number != 0
+        if number > 0 then
+            output number + " is positive."
+        else
+            output number + " is negative."
+        endif
+    
+    output "Please input a number. Type 0 to end program."
+    input number
+    endwhile
+
+
+stop

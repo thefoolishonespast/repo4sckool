@@ -1,0 +1,45 @@
+//A company offers quantity-based discounts to customers who order multiple items.
+//This program asks the user to enter the number of items they wish to order (for a single customer).
+//Based on the entered quantity, this program should determine the appropriate discount rate,
+//then calculate and display.
+
+start
+    DECLARATIONS
+        num quantity
+        num price = 2.99
+        num SIZE = 5
+        num discounts[5] = 0, 0.05, 0.10, 0.15, 0.20
+        num quantityLimits[5] = 0, 11, 26, 51, 101
+        num x
+        num quantPrice = 0
+        num finalBill = 0
+
+    housekeeping()
+    findDiscount()
+    output()
+
+
+
+
+stop
+
+    housekeeping()
+        output "how many items are you ordering: "
+        input quantity
+    return
+
+    findDiscount()
+        x = SIZE - 1
+        while quantity < quantityLimits[x]
+            x = x-1
+        endwhile
+    return
+
+    output()
+        quantPrice = quantity * price
+        finalBill = quantPrice * (1 - discounts[x])        //<----------- thought process in the flow chart for this
+        output "Total items ordered: " + quantity
+        output "Price of items ordered: $" + quantPrice
+        output "Discount acquired: " + (discounts[x] * 100) + "%"
+        output "Final bill: $" + finalBill
+    return

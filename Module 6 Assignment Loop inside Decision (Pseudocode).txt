@@ -1,0 +1,22 @@
+//I want to play a game
+
+start
+    DECLARATIONS
+        num amount
+        str answer
+        str msg = "hello"
+
+
+    output "Would you like to play a 'hello' game? Type yes if you do. "
+    input answer
+    
+
+    if answer = "yes" then
+        output "How many times do you want to see the word 'hello'? "
+        input amt
+        while amt > 0
+            output "hello"
+            amt = amt - 1
+        endwhile
+    endif
+stop

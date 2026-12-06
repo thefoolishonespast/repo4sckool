@@ -1,0 +1,42 @@
+//A customer qualifies for a premium rate if they have made more than 200 calls and the total call duration exceeds 1000 minutes.
+
+Start
+    DECLARATIONS
+
+        str customerName
+        num callsMade
+        num callDuration 
+        num callsRequirement = 200
+        num callDurationRequirement = 1000
+        bool premium
+    
+    
+
+    housekeeping()
+    calculateForPremium()
+    verdict()
+
+End
+
+    housekeeping()
+        customerName = input("Enter customer name: )
+        callsMade = input("How many calls has " + customerName + " made for the last month? ")
+        callDuration = input("How many minutes has " + customerName + " made for the last month? ")
+    return
+
+    calculateForPremium()
+        premium = false
+            if callsMade > callsRequirement then                //since both conditions need to be met, it should be fine to nest it like this i think
+                if callDuration > callDurationRequirement then 
+                    premium = true 
+                endif
+            endif                                               //if the conditions are not met, premium stays false and does not become true
+    return
+
+    verdict()
+        if premium = true
+            output("Customer " + customerName + " gets a premium rate.")
+        else
+            output("Customer " + customerName + " gets a normal rate.")
+        endif
+    return
