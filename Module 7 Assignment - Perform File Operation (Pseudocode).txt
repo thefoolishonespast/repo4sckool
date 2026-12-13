@@ -1,0 +1,33 @@
+//Employee information is saved in a file named employee.dat
+//This is a program that will:
+//Read and access the data from employee.dat
+//Calculate the gross pay for each employee
+//Save each employee's updated information in a new file named updatedemployee.dat
+
+start
+    Declarations
+        string firstName
+        string lastName
+        num payRate
+        num hoursWorked
+        num grossPay
+        InputFile employeeFile
+        OutputFile updatedFile
+
+    housekeeping()
+    while not eof
+        grossPay = payRate * hoursWorked
+        output firstName, lastName, payRate, hoursWorked, grossPay to updatedFile
+        input firstName, lastName, payRate, hoursWorked from employeeFile
+    endwhile
+
+    close employeeFile
+    close updatedFile
+stop
+
+housekeeping()
+    open employeeFile "employee.dat"
+    open updatedFile "updatedemployee.dat"
+    input firstName, lastName, payRate, hoursWorked from employeeFile
+return
+

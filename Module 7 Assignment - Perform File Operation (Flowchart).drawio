@@ -1,0 +1,116 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="Jpu1imijAuMxi4C2V_Os">
+    <mxGraphModel dx="1094" dy="693" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g7-FH0dQlPtemr0EozWB-5" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fillColor=default;" value="&lt;font face=&quot;Comic Sans MS&quot;&gt;start&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="65" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;strokeColor=default;align=left;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;gradientColor=none;" value="&lt;div&gt;&lt;code&gt;&lt;font face=&quot;Comic Sans MS&quot;&gt;DECLARATIONS&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;string firstName&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;string lastName&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num payRate&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num hoursWorked&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num grossPay&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;InputFile employeeFile&lt;br&gt;        &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;OutputFile updatedFile&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="235" width="210" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;fontFamily=Comic Sans MS;" value="&lt;div&gt;Employee information is saved in a file named employee.dat&lt;/div&gt;&lt;div&gt;This is a program that will:&lt;/div&gt;&lt;div&gt;Read and access the data from employee.dat&lt;/div&gt;&lt;div&gt;Calculate the gross pay for each employee because the original employee file did not have that&lt;/div&gt;&lt;div&gt;Save each employee&#39;s updated information in a new file named updatedemployee.dat&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="50" x="165" y="2.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-38" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-9" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="open employeeFile &quot;employee.dat&quot;" vertex="1">
+          <mxGeometry height="75" width="125" x="312.5" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-39" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-11" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="open updatedFile &quot;updatedemployee.dat&quot;" vertex="1">
+          <mxGeometry height="75" width="177.5" x="286.25" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-14" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="&lt;span style=&quot;text-align: left;&quot;&gt;input&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;firstName,&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;lastName, payRate,&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;hoursWorked&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;from employeeFile&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="177.5" x="286.25" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-25" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="290" width="177.5" x="277.5" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-3" parent="g7-FH0dQlPtemr0EozWB-25" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;rounded=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;gradientColor=none;" value="&lt;font face=&quot;Comic Sans MS&quot;&gt;stop&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="38.75" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-18" parent="g7-FH0dQlPtemr0EozWB-25" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="close employeeFile &quot;employee.dat&quot;" vertex="1">
+          <mxGeometry height="75" width="125" x="26.25" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-19" parent="g7-FH0dQlPtemr0EozWB-25" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="close updatedFile &quot;updatedemployee.dat&quot;" vertex="1">
+          <mxGeometry height="75" width="177.5" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-20" edge="1" parent="g7-FH0dQlPtemr0EozWB-25" source="g7-FH0dQlPtemr0EozWB-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-22" edge="1" parent="g7-FH0dQlPtemr0EozWB-25" source="g7-FH0dQlPtemr0EozWB-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-31" connectable="0" parent="1" style="group;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="71" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-32" parent="g7-FH0dQlPtemr0EozWB-31" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=process;whiteSpace=wrap;rounded=1;size=0.14;arcSize=6;labelPerimeter=1;strokeColor=default;strokeWidth=2;align=center;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="60" width="100" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-33" parent="g7-FH0dQlPtemr0EozWB-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="&lt;font face=&quot;Comic Sans MS&quot; style=&quot;font-size: 9px;&quot;&gt;housekeeping()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-37" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-36" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;rounded=1;strokeColor=default;align=center;verticalAlign=middle;arcSize=12;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="housekeeping()" vertex="1">
+          <mxGeometry height="60" width="100" x="325" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-40" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="376" width="125" x="58.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-15" parent="g7-FH0dQlPtemr0EozWB-40" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;rounded=1;strokeColor=default;align=center;verticalAlign=middle;arcSize=12;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="eof?" vertex="1">
+          <mxGeometry height="112" width="112" x="6.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-26" parent="g7-FH0dQlPtemr0EozWB-40" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;fillColor=default;" value="grossPay = hoursWorked * payRate" vertex="1">
+          <mxGeometry height="100" width="100" x="12.5" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-28" parent="g7-FH0dQlPtemr0EozWB-40" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="output firstName,&lt;div&gt;lastName,&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;payRate,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;hoursWorked, grossPay&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;to updatedFile&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="125" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-27" edge="1" parent="g7-FH0dQlPtemr0EozWB-40" source="g7-FH0dQlPtemr0EozWB-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-29" edge="1" parent="g7-FH0dQlPtemr0EozWB-40" source="g7-FH0dQlPtemr0EozWB-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-41" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="30" width="60" x="277.5" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-21" edge="1" parent="g7-FH0dQlPtemr0EozWB-41" source="g7-FH0dQlPtemr0EozWB-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-23" parent="g7-FH0dQlPtemr0EozWB-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=12;fontColor=default;" value="yes" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-42" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-43" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fontFamily=Comic Sans MS;" value="input firstName,&lt;div&gt;lastName,&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;payRate,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;hoursWorked,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;from employeeFile&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="147.5" x="47.25" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-44" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="g7-FH0dQlPtemr0EozWB-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g7-FH0dQlPtemr0EozWB-45" edge="1" parent="1" source="g7-FH0dQlPtemr0EozWB-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" x="-0.2282" as="geometry">
+            <Array as="points">
+              <mxPoint x="27.3" y="1002" />
+              <mxPoint x="27.3" y="490" />
+              <mxPoint x="65" y="490" />
+            </Array>
+            <mxPoint x="121" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
